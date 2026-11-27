@@ -1,0 +1,6 @@
+{
+  "name": "Bhagesh Music",
+  "description": "Offline music player with local audio scanning, MediaSession background playback, playlists, favourites, and a dark purple aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
